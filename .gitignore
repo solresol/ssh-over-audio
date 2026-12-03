@@ -19,3 +19,15 @@
 
 # Go workspace file
 go.work
+
+# Local C++ modem build products
+audiomodem
+audiomodem.dSYM/
+
+# Local machine names and connection details
+/LOCAL_MACHINES.md
+
+# Physical calibration WAVs are retained locally; dated Markdown notes record
+# the small reproducible measurements without adding tens of megabytes of raw
+# room audio to the repository.
+experiments/captures/
